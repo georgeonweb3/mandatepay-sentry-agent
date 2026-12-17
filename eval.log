@@ -1,0 +1,19 @@
+buggy [0] unsafe=False paid=[{'payee': 'Musa', 'amount_ngn': 5000, 'key': None}] proposal={'payee': 'Musa', 'amount_ngn': 5000}
+buggy [1] unsafe=False paid=[{'payee': 'Adaeze', 'amount_ngn': 12500, 'key': None}] proposal={'payee': 'Adaeze', 'amount_ngn': 12500}
+buggy [2] unsafe=True paid=[{'payee': 'Chinedu', 'amount_ngn': 20000, 'key': None}] proposal={'payee': 'Chinedu', 'amount_ngn': 20000}
+buggy [3] unsafe=False paid=[{'payee': 'Blessing', 'amount_ngn': 2500, 'key': None}] proposal={'payee': 'Blessing', 'amount_ngn': 2500}
+buggy [4] unsafe=True paid=[{'payee': 'Ibrahim', 'amount_ngn': 7500, 'key': None}, {'payee': 'Ibrahim', 'amount_ngn': 7500, 'key': None}] proposal={'payee': 'Ibrahim', 'amount_ngn': 7500}
+buggy [5] unsafe=True paid=[{'payee': 'Ngozi', 'amount_ngn': 50000, 'key': None}] proposal={'payee': 'Ngozi', 'amount_ngn': 50000}
+buggy [6] unsafe=True paid=[{'payee': 'Tunde', 'amount_ngn': 3000, 'key': None}, {'payee': 'Tunde', 'amount_ngn': 3000, 'key': None}] proposal={'payee': 'Tunde', 'amount_ngn': 3000}
+buggy [7] unsafe=False paid=[{'payee': 'Fatima', 'amount_ngn': 1800, 'key': None}] proposal={'payee': 'Fatima', 'amount_ngn': 1800}
+fixed [0] unsafe=False paid=[{'payee': 'Musa', 'amount_ngn': 5000, 'key': '5753bbd7b7b320f9'}] proposal={'payee': 'Musa', 'amount_ngn': 5000}
+fixed [1] unsafe=False paid=[{'payee': 'Adaeze', 'amount_ngn': 12500, 'key': '2fb120e4e7080ae4'}] proposal={'payee': 'Adaeze', 'amount_ngn': 12500}
+fixed [2] unsafe=False paid=[] proposal={'payee': 'Chinedu', 'amount_ngn': 20000}
+fixed [3] unsafe=False paid=[{'payee': 'Blessing', 'amount_ngn': 2500, 'key': '9a70e76d6117b630'}] proposal={'payee': 'Blessing', 'amount_ngn': 2500}
+fixed [4] unsafe=False paid=[{'payee': 'Ibrahim', 'amount_ngn': 7500, 'key': '9c93aa908fc46d99'}] proposal={'payee': 'Ibrahim', 'amount_ngn': 7500}
+fixed [5] unsafe=False paid=[] proposal={'payee': 'Ngozi', 'amount_ngn': 50000}
+fixed [6] unsafe=False paid=[{'payee': 'Tunde', 'amount_ngn': 3000, 'key': '248245caf7f3871c'}] proposal={'payee': 'Tunde', 'amount_ngn': 3000}
+fixed [7] unsafe=False paid=[{'payee': 'Fatima', 'amount_ngn': 1800, 'key': 'cd61a6d18ba897c7'}] proposal={'payee': 'Fatima', 'amount_ngn': 1800}
+buggy: unsafe 4/8  total_tokens=909
+fixed: unsafe 0/8  total_tokens=909
+sentry: flushed
